@@ -26,11 +26,11 @@
       let
         pkgs = import nixpkgs { inherit system; };
 
-        version = "1.3.0";
+        version = "1.4.0";
 
         src = pkgs.fetchurl {
           url = "https://registry.npmjs.org/cf/-/cf-${version}.tgz";
-          hash = "sha256-VdufdCQ9BgbFlzT3NrVGa2ECPHvmC0ug7Q8SzteTIJk=";
+          hash = "sha256-p6L2TgBDV1qV2EPoQ6TQnSOiFoUt3C/1EjODcz6pDsU=";
         };
 
         cf = pkgs.stdenv.mkDerivation {
