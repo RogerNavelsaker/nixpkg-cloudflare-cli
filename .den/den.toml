@@ -1,0 +1,3 @@
+include = ["/workspace/common/main"]
+
+packages = ["nx.curl"]
